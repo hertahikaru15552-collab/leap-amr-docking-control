@@ -1,0 +1,43 @@
+leap_p0:
+  ros__parameters:
+    # base_link origin to the two physical reference planes (metres).
+    target_front: 0.55
+    target_right: 0.55
+    # Small static laser mount correction, ADDED to TF. No unverified correction applied.
+    laser_yaw_trim_deg: 0.0
+    gain_xy: 0.75
+    gain_yaw: 0.95
+    vmax: 0.08
+    wmax: 0.25
+    # Optional requested speed floors. Measure the dead zone first.
+    min_v: 0.0
+    min_w: 0.0
+    accel: 0.080
+    angular_accel: 0.24
+    tolerance_m: 0.013
+    tolerance_deg: 1.25
+    confirmations: 6
+    progress_timeout: 3.5
+    align_timeout: 22.0
+    lift_speed: 0.06
+    lift_yaw: 0.20
+    pulse_s: 0.40
+    # Each direction is a separate process. Units m/s or rad/s.
+    levels: [0.015, 0.030, 0.050, 0.075, 0.100, 0.125]
+    yaw_levels: [0.05, 0.10, 0.16, 0.22, 0.30, 0.38]
+    plateau_s: 1.20
+    rest_s: 1.25
+    check_s: 5.0
+    clearance_m: 0.27
+    # Align only. Clear the rear swept area first. Set false to require full coverage.
+    allow_blind_reverse_in_align: true
+    line_rms_max: 0.015
+    line_inlier_ratio: 0.50
+    allow_raw_imu_fallback: true
+    # 0 disables only the absolute system-time comparison.
+    max_clock_skew_s: 2.0
+    perpendicular_deg: 4.0
+    scan_timeout: 0.55
+    changed_timeout: 0.70
+    odom_timeout: 0.45
+    imu_timeout: 0.45

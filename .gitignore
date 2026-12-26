@@ -1,0 +1,11 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+real2sim_decoupling/work/
+real2sim_decoupling/audit/
+real2sim_decoupling/data/*
+!real2sim_decoupling/data/a01.txt
+!real2sim_decoupling/data/initial.txt
+!real2sim_decoupling/data/steps.csv

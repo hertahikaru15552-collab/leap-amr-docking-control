@@ -1,0 +1,11 @@
+# STATUS only reports the present software state. STOP takes priority.
+uint8 STATUS=0
+uint8 STOP=1
+uint8 REQUEST=2
+uint8 operation
+uint32 ticket
+---
+# queued does not mean that the motion task has granted the request.
+bool queued
+uint32 state
+uint32 ticket

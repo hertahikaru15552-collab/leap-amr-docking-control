@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.webp -text
+*.patch -text
+*.srv -text
+motion_watchdog.h -text
